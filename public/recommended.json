@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Men’s Running Shoes | AirFlex",
+        "category": "Men",
+        "discount": "35% Off",
+        "rating": 4.6,
+        "reviews": 720,
+        "currentPrice": "2,275",
+        "oldPrice": "3,500",
+        "inStock": 95,
+        "image": "https://i.ibb.co/S4v6Mh4n/6aafa33e36c374957214a60f796ea5320e5d8337.jpg",
+        "images": [
+            "https://images.unsplash.com/photo-1539185441755-769473a23570",
+            "https://images.unsplash.com/photo-1606813902919-7e4b3a9ef3a7"
+        ],
+        "deliveryCharge": {
+            "insideDhaka": "50 Tk",
+            "outsideDhaka": "100 Tk"
+        },
+        "deliveryTimeline": {
+            "insideDhaka": "1-3 working days",
+            "outsideDhaka": "3-5 working days"
+        },
+        "phoneNumber": "+880 1600 321 456",
+        "brand": "AirFlex",
+        "model": "AF-RUN-2025",
+        "mainColor": "Grey",
+        "warrantyDetails": "6 months warranty",
+        "weight": "500 grams",
+        "materialType": "Mesh & Rubber",
+        "dimensions": "Variable sizes",
+        "connectivity": "N/A",
+        "waterResistance": "Yes",
+        "battery": "N/A"
+    },
+    {
+        "id": 1,
+        "name": "Men’s Running Shoes | AirFlex",
+        "category": "Men",
+        "discount": "35% Off",
+        "rating": 4.6,
+        "reviews": 720,
+        "currentPrice": "2,275",
+        "oldPrice": "3,500",
+        "inStock": 95,
+        "image": "https://i.ibb.co/GfKF7Lqn/f214a8e0d40e9a5a8d70bec445e969106ab25e16.jpg",
+        "images": [
+            "https://images.unsplash.com/photo-1539185441755-769473a23570",
+            "https://images.unsplash.com/photo-1606813902919-7e4b3a9ef3a7"
+        ],
+        "deliveryCharge": {
+            "insideDhaka": "50 Tk",
+            "outsideDhaka": "100 Tk"
+        },
+        "deliveryTimeline": {
+            "insideDhaka": "1-3 working days",
+            "outsideDhaka": "3-5 working days"
+        },
+        "phoneNumber": "+880 1600 321 456",
+        "brand": "AirFlex",
+        "model": "AF-RUN-2025",
+        "mainColor": "Grey",
+        "warrantyDetails": "6 months warranty",
+        "weight": "500 grams",
+        "materialType": "Mesh & Rubber",
+        "dimensions": "Variable sizes",
+        "connectivity": "N/A",
+        "waterResistance": "Yes",
+        "battery": "N/A"
+    },
+    {
+        "id": 1,
+        "name": "Men’s Running Shoes | AirFlex",
+        "category": "Men",
+        "discount": "35% Off",
+        "rating": 4.6,
+        "reviews": 720,
+        "currentPrice": "2,275",
+        "oldPrice": "3,500",
+        "inStock": 95,
+        "image": "https://i.ibb.co/jZswqqHL/706206cef51dcc833bb304556205edc26e2fabc2.jpg",
+        "images": [
+            "https://images.unsplash.com/photo-1539185441755-769473a23570",
+            "https://images.unsplash.com/photo-1606813902919-7e4b3a9ef3a7"
+        ],
+        "deliveryCharge": {
+            "insideDhaka": "50 Tk",
+            "outsideDhaka": "100 Tk"
+        },
+        "deliveryTimeline": {
+            "insideDhaka": "1-3 working days",
+            "outsideDhaka": "3-5 working days"
+        },
+        "phoneNumber": "+880 1600 321 456",
+        "brand": "AirFlex",
+        "model": "AF-RUN-2025",
+        "mainColor": "Grey",
+        "warrantyDetails": "6 months warranty",
+        "weight": "500 grams",
+        "materialType": "Mesh & Rubber",
+        "dimensions": "Variable sizes",
+        "connectivity": "N/A",
+        "waterResistance": "Yes",
+        "battery": "N/A"
+    },
+    {
+        "id": 1,
+        "name": "Men’s Running Shoes | AirFlex",
+        "category": "Men",
+        "discount": "35% Off",
+        "rating": 4.6,
+        "reviews": 720,
+        "currentPrice": "2,275",
+        "oldPrice": "3,500",
+        "inStock": 95,
+        "image": "https://i.ibb.co/YTQtMBYL/452bc55271fc935d1099d141686e2b208a3b9948.jpg",
+        "images": [
+            "https://images.unsplash.com/photo-1539185441755-769473a23570",
+            "https://images.unsplash.com/photo-1606813902919-7e4b3a9ef3a7"
+        ],
+        "deliveryCharge": {
+            "insideDhaka": "50 Tk",
+            "outsideDhaka": "100 Tk"
+        },
+        "deliveryTimeline": {
+            "insideDhaka": "1-3 working days",
+            "outsideDhaka": "3-5 working days"
+        },
+        "phoneNumber": "+880 1600 321 456",
+        "brand": "AirFlex",
+        "model": "AF-RUN-2025",
+        "mainColor": "Grey",
+        "warrantyDetails": "6 months warranty",
+        "weight": "500 grams",
+        "materialType": "Mesh & Rubber",
+        "dimensions": "Variable sizes",
+        "connectivity": "N/A",
+        "waterResistance": "Yes",
+        "battery": "N/A"
+    }
+]

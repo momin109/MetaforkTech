@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+.font-pt {
+  font-family: "PT Sans", sans-serif;
+}
+
+.btn-primary {
+  @apply px-6 py-3 rounded-sm font-medium text-white shadow-lg bg-gradient-to-r from-[#F2AC1E] to-[#F05C21] hover:from-[#E19C1D] hover:to-[#DD4F1F] transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#F2AC1E];
+}
+
+.btn-secondary {
+  @apply bg-amber-500 px-5 py-2 rounded-md font-medium text-white hover:bg-amber-600 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-500;
+}
+
+.font-pt {
+  font-family: "PT Sans", sans-serif;
+}
+
+.test {
+  @apply text-green-600;
+}
+
+.cardheading {
+  @apply text-[#424242] capitalize;
+}
+
+.label {
+  @apply block mb-1 text-[#343434];
+}
+
+.cardheading {
+  @apply text-[18px] font-[600] text-[#343434];
+}
+.status-cell {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.status-P {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+.status-A {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+.status-L {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+.status-WK {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+.status-HL {
+  background-color: #ddd6fe;
+  color: #7c3aed;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 220px;
+  background-color: #1f2937;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -110px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 14px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
